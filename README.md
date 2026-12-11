@@ -15,3 +15,8 @@ Consultar volúmenes masivos de datos públicos sin descargar archivos pesados n
 docker build -t bigquery-trends-app .
 docker run -p 8080:8080 bigquery-trends-app
 ```
+## Demostración en Vivo
+
+Resultado ejecutándose desde un contenedor Docker conectado a **BigQuery Sandbox** (`bigquery-public-data.google_trends.top_terms`):
+
+![Pipeline BigQuery en vivo](demo-bigquery-pipeline.png.png)
